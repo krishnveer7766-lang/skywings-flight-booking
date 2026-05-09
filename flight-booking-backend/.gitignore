@@ -1,0 +1,22 @@
+# ── Spring Boot / Maven ─────────────────────────────
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+*.orig
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Spring Boot H2 DB files (in-memory, no need to commit)
+*.db
